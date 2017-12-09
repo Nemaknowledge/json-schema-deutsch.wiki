@@ -65,7 +65,7 @@ JSON Schema unterstützt aktuell folgende Datentypen:
 * [string](String): Zeichenketten
 
 Darüber hinaus lassen sich Datentypen auch kombinieren, erweitern und ausschließen, was über die Schlüsselwörter `allOf`, `anyOf`, `oneOf` und `not` realisiert werden kann.
-Weitere Informationen hierzu gibt es [hier](combining-schemas.md).
+Weitere Informationen hierzu gibt es [hier](Kombinieren-und-ausschließen).
 
 ### Enumerationen
 Bei allen Datentypen sind auch Enumerationen mögliche, siehe [enum](Enum).
