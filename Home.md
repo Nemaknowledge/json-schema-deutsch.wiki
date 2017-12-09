@@ -56,17 +56,17 @@ Sollen hingegen mehrere Datentypen erlaubt werden, so kann hier auch ein Array a
 ### Datentypen
 JSON Schema unterstützt aktuell folgende Datentypen:
 
-* [array](array.md): Liste von Werten
-* [boolean](boolean.md): `true` oder `false`
-* [integer](integer.md): Ganzzahlige Nummern
-* [null](null.md): Nur `null`
-* [number](number.md): Beliebige Zahlen
-* [object](object.md): Objekte - `key-value`-Paare
-* [string](string.md): Zeichenketten
+* [array](Array): Liste von Werten
+* [boolean](Boolean): `true` oder `false`
+* [integer](Integer): Ganzzahlige Nummern
+* [null](Null): Nur `null`
+* [number](Number): Beliebige Zahlen
+* [object](Object): Objekte - `key-value`-Paare
+* [string](String): Zeichenketten
 
 Darüber hinaus lassen sich Datentypen auch kombinieren, erweitern und ausschließen, was über die Schlüsselwörter `allOf`, `anyOf`, `oneOf` und `not` realisiert werden kann.
 Weitere Informationen hierzu gibt es [hier](combining-schemas.md).
 
 ### Enumerationen
-Bei allen Datentypen sind auch Enumerationen mögliche, siehe [enum](types/enum.md).
+Bei allen Datentypen sind auch Enumerationen mögliche, siehe [enum](Enum).
 
